@@ -129,15 +129,15 @@ if upazila_info:
                         time.sleep(1)
                         st.rerun()
 else:
-    # একদম নতুন অ্যাক্টিভেশন (৪,৯৯৯ টাকা)
+    # একদম নতুন অ্যাক্টিভেশন (১,৯৯৯ টাকা)
     st.sidebar.warning(f"🛑 {selected_upazila} উপজেলাটি এখনো একটিভেট করা হয়নি।")
     
-    show_payment_gateway = st.sidebar.checkbox("💳 নতুন লাইসেন্স একটিভ করুন (৪,৯৯৯ টাকা)")
+    show_payment_gateway = st.sidebar.checkbox("💳 নতুন লাইসেন্স একটিভ করুন (১,৯৯৯ টাকা)")
     if show_payment_gateway:
         st.sidebar.markdown(
             f"<div style='background-color:#fff3cd; padding:10px; border-radius:5px; border-left:5px solid #ffc107; color:#856404; font-size:13px;'>"
             f"<b>অ্যাক্টিভেশন নির্দেশিকা (মেয়াদ ২ বছর):</b><br>"
-            f"আপনার উপজেলা আনলক করতে নিচের নম্বরে <b>৪,৯৯৯ টাকা</b> Send Money করুন।<br>"
+            f"আপনার উপজেলা আনলক করতে নিচের নম্বরে <b>১,৯৯৯ টাকা</b> Send Money করুন।<br>"
             f"📱 <b>নগদ/রকেট:</b> 01725314028"
             f"</div>", 
             unsafe_allow_html=True
